@@ -1,0 +1,14 @@
+.env
+.env.local
+credentials.json
+token.json
+*.pem
+*.key
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.vscode/
+*.log
+
